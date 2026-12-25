@@ -1,0 +1,9 @@
+<!-- Add inside <ossec_config> in /var/ossec/etc/ossec.conf on wazuh-siem -->
+<!-- Enables raw Syslog ingestion over UDP port 514 from the Host-Only subnet -->
+<remote>
+  <connection>syslog</connection>
+  <port>514</port>
+  <protocol>udp</protocol>
+  <allowed-ips>192.168.56.0/24</allowed-ips>
+  <local_ip>192.168.56.10</local_ip>
+</remote>

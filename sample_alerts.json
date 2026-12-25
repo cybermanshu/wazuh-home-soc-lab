@@ -1,0 +1,1 @@
+﻿{"timestamp":"2026-12-25T15:00:00Z","rule":{"id":"100010","level":10,"description":"HOME-SOC: Potential SSH brute-force attack from 192.168.56.30"},"agent":{"name":"ubuntu-ep"},"data":{"srcip":"192.168.56.30"}}

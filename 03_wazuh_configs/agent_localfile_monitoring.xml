@@ -1,0 +1,25 @@
+<!-- Add inside <ossec_config> in /var/ossec/etc/ossec.conf on ubuntu-ep -->
+<!-- SSH, Sudo, and Account Management -->
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/auth.log</location>
+</localfile>
+
+<!-- General System & Firewall Events -->
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/syslog</location>
+</localfile>
+
+<localfile>
+  <log_format>syslog</log_format>
+  <location>/var/log/kern.log</location>
+</localfile>
+
+<!-- Command Monitoring: Listening Ports (diff output triggers alerts on changes) -->
+<localfile>
+  <log_format>full_command</log_format>
+  <command>ss -tulpn</command>
+  <alias>listening_ports</alias>
+  <frequency>60</frequency>
+</localfile>
